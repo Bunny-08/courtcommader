@@ -1,0 +1,5 @@
+{
+  "name": "CourtCommander",
+  "description": "A comprehensive badminton court booking platform featuring multi-resource management, dynamic pricing engines, and real-time availability tracking.",
+  "requestFramePermissions": []
+}
